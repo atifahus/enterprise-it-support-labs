@@ -1,2 +1,1 @@
-# enterprise-it-support-labs
-Hands-on enterprise IT support labs demonstrating troubleshooting, system administration, networking, Microsoft 365, Entra ID, Active Directory, and endpoint management.
+Hands-on enterprise IT support portfolio covering network troubleshooting, Microsoft 365 administration, Microsoft Entra ID, employee lifecycle management, Windows troubleshooting, Active Directory, and Microsoft Intune.
